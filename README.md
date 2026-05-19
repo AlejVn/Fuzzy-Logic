@@ -181,8 +181,3 @@ reglas.txt    ──► BaseConocimiento  ──► ReglaDifusa[]
 ```
 
 ---
-
-## Autores
-
-Grupo 2 — Introducción a la Inteligencia Artificial  
-Pontificia Universidad Javeriana · 2026
