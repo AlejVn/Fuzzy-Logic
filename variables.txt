@@ -1,0 +1,30 @@
+# Archivo de variables linguisticas - Sistema de Propinas
+# Formato: VARIABLE <nombre> <rangoMin> <rangoMax>
+#          CONJUNTO <nombre> <a> <b> <c> <d>
+# Nota: Si b == c, la funcion es triangular; si b != c, es trapezoidal
+# Para funciones shoulder izquierda: a == b (plateau al inicio)
+# Para funciones shoulder derecha:   c == d (plateau al final)
+
+# -------------------------------------------------------
+# Variable 1: Calidad del servicio [0, 10]
+# -------------------------------------------------------
+VARIABLE servicio 0 10
+CONJUNTO malo    0 0 2 4
+CONJUNTO regular 2 4 6 8
+CONJUNTO bueno   6 8 10 10
+
+# -------------------------------------------------------
+# Variable 2: Calidad de la comida [0, 10]
+# -------------------------------------------------------
+VARIABLE comida 0 10
+CONJUNTO mala      0 0 3 5
+CONJUNTO aceptable 3 5 7 9
+CONJUNTO excelente 7 9 10 10
+
+# -------------------------------------------------------
+# Variable 3: Porcentaje de propina [0, 30]
+# -------------------------------------------------------
+VARIABLE propina 0 30
+CONJUNTO baja   0 0 5 10
+CONJUNTO media  8 13 17 22
+CONJUNTO alta   20 25 30 30

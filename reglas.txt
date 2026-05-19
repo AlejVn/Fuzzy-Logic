@@ -1,0 +1,30 @@
+# Archivo de reglas difusas - Sistema de Propinas
+# Formato: IF <var1> IS <conj1> AND <var2> IS <conj2> THEN <varSal> IS <conjSal>
+# Las palabras clave IF, IS, AND, THEN son obligatorias y en mayuscula
+
+# Si el servicio es malo y la comida es mala -> propina baja
+IF servicio IS malo AND comida IS mala THEN propina IS baja
+
+# Si el servicio es malo y la comida es aceptable -> propina baja
+IF servicio IS malo AND comida IS aceptable THEN propina IS baja
+
+# Si el servicio es malo y la comida es excelente -> propina media
+IF servicio IS malo AND comida IS excelente THEN propina IS media
+
+# Si el servicio es regular y la comida es mala -> propina baja
+IF servicio IS regular AND comida IS mala THEN propina IS baja
+
+# Si el servicio es regular y la comida es aceptable -> propina media
+IF servicio IS regular AND comida IS aceptable THEN propina IS media
+
+# Si el servicio es regular y la comida es excelente -> propina media
+IF servicio IS regular AND comida IS excelente THEN propina IS media
+
+# Si el servicio es bueno y la comida es mala -> propina media
+IF servicio IS bueno AND comida IS mala THEN propina IS media
+
+# Si el servicio es bueno y la comida es aceptable -> propina alta
+IF servicio IS bueno AND comida IS aceptable THEN propina IS alta
+
+# Si el servicio es bueno y la comida es excelente -> propina alta
+IF servicio IS bueno AND comida IS excelente THEN propina IS alta
